@@ -2548,5 +2548,102 @@
     "video_path": null,
     "published": false,
     "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-17",
+    "topic": "[NEWS] Two staff killed in Israeli strike on Gaza medical clinic, MSF says: Here's What It Means for the World",
+    "title": "مذبحة غزة: 2 من الطواقم الطبية استشهدوا!",
+    "script_path": "batch_output/2026-09-17/script.json",
+    "video_path": "batch_output/2026-09-17/short.mp4",
+    "audio_path": "batch_output/2026-09-17/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-17/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "هل يجب على العالم التدخل عسكرياً؟ 🤔 A) نعم، فوراً! 🚀 B) لا، العقوبات فقط 🚫 C) انتظروا الأدلة 🧐 شارك رأيك! ⬇️",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on مذبحة غزة: 2 من الطواقم الطبية استشهدوا!... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🎯 PREDICTION GAME: What happens by end of 2026?\n\nDrop your prediction — I'll pin the best one! 📌\n\nMost creative prediction wins a shoutout! 🏆"
+    },
+    "score": 33
+  },
+  {
+    "scheduled_date": "2026-09-18",
+    "topic": "[NEWS] What Iran's Underground Construction Raises Nuclear Alarm Really Means for the Future",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-19",
+    "topic": "[NEWS] Why Areas near Bahrain US military base largely deserted months after Iran Changes Everything",
+    "title": "خطير: شبح إيران يُفرغ البحرين؟ أمريكا في خطر!",
+    "script_path": "batch_output/2026-09-19/script.json",
+    "video_path": "batch_output/2026-09-19/short.mp4",
+    "audio_path": "batch_output/2026-09-19/narration.mp3",
+    "thumbnail_path": "batch_output/2026-09-19/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🔥 Bold prediction time: How does this end?\n\nA) Escalation 💥\nB) Diplomacy 🤝\nC) Surprise twist 🔄\n\nDrop your answer! 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on خطير: شبح إيران يُفرغ البحرين؟ أمريكا في... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🎯 PREDICTION GAME: What happens by end of 2026?\n\nDrop your prediction — I'll pin the best one! 📌\n\nMost creative prediction wins a shoutout! 🏆"
+    },
+    "score": 38
+  },
+  {
+    "scheduled_date": "2026-09-20",
+    "topic": "[NEWS] Iran Bleeds US Military Dry; IRGC Wipes Out MQ: The Analysis Nobody Is Giving You",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-21",
+    "topic": "[NEWS] 'They just kept killing': Here's What It Means for the World",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-22",
+    "topic": "[NEWS] What Dozens killed in Myanmar military strikes on wedding venue and school Really Means for the Future",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-09-23",
+    "topic": "[NEWS] Why Iran Is Accused of Killing Two Italian Technicians in Kuwait, and the  Changes Everything",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
   }
 ]
