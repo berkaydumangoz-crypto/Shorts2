@@ -2725,5 +2725,102 @@
     "video_path": null,
     "published": false,
     "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-01",
+    "topic": "[NEWS] Iran just made a historic move in Libya: Here's why it changes everything",
+    "title": "2024: إيران تتوسع في ليبيا.. الغرب صامت!",
+    "script_path": "batch_output/2026-10-01/script.json",
+    "video_path": "batch_output/2026-10-01/short.mp4",
+    "audio_path": "batch_output/2026-10-01/narration.mp3",
+    "thumbnail_path": "batch_output/2026-10-01/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🔥 Bold prediction time: How does this end?\n\nA) Escalation 💥\nB) Diplomacy 🤝\nC) Surprise twist 🔄\n\nDrop your answer! 👇",
+      "community_poll": {
+        "text": "Should the West intervene in Libya with Iran's growing influence? 🤔🌍",
+        "poll_options": [
+          "Yes, they must",
+          "No, stay out",
+          "Only if asked",
+          "Support Libya's choice"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🧠 INTEL TEST: Based on this briefing...\n\nWhat would YOU do as commander-in-chief?\nMost strategic answer wins! 🎖️👇"
+    },
+    "score": 42
+  },
+  {
+    "scheduled_date": "2026-10-02",
+    "topic": "[NEWS] Iran's authorities defiant as US eyes squeezed oil exports: The REAL reason behind the escalation",
+    "title": "صادم: إيران تتحدى أمريكا.. النفط هو المفتاح!",
+    "script_path": "batch_output/2026-10-02/script.json",
+    "video_path": "batch_output/2026-10-02/short.mp4",
+    "audio_path": "batch_output/2026-10-02/narration.mp3",
+    "thumbnail_path": "batch_output/2026-10-02/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "🔥 Bold prediction time: How does this end?\n\nA) Escalation 💥\nB) Diplomacy 🤝\nC) Surprise twist 🔄\n\nDrop your answer! 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on صادم: إيران تتحدى أمريكا.. النفط هو المف... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "⚡ 30-SECOND CHALLENGE: After watching this video...\n\nWhat's the ONE thing that could change everything?\nBest answer gets pinned! 📌👇"
+    },
+    "score": 31
+  },
+  {
+    "scheduled_date": "2026-10-03",
+    "topic": "[NEWS] Eisenkot takes over: What the new Gaza strategy means for the entire Middle East",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-04",
+    "topic": "[NEWS] Moscow just rejected the ceasefire: Here's why this changes everything",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-05",
+    "topic": "[NEWS] Six Colombian soldiers killed near the Venezuelan border: What nobody is telling you",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-06",
+    "topic": "[NEWS] The REAL reason behind Moscow's sudden rejection of the peace deal",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-07",
+    "topic": "[NEWS] What does Trump's explosive Putin claim mean for the war in Ukraine?",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
   }
 ]
