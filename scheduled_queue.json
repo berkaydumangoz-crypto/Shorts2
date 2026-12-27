@@ -2885,5 +2885,102 @@
     "video_path": null,
     "published": false,
     "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-15",
+    "topic": "[NEWS] Boko Haram kills 56 Chad soldiers near Niger border: What this brutal massacre means for regional stability",
+    "title": "مرعب: 56 جنديًا تشاديًا قُتلوا.. أفريقيا تشتعل!",
+    "script_path": "batch_output/2026-10-15/script.json",
+    "video_path": "batch_output/2026-10-15/short.mp4",
+    "audio_path": "batch_output/2026-10-15/narration.mp3",
+    "thumbnail_path": "batch_output/2026-10-15/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "مذبحة تشاد: 56 جنديًا.. هل هي بداية حرب جهادية كبرى؟ 🤔\nA) نعم، مخطط كبير.\nB) لا، مجرد تصعيد.\nC) لا أعرف.\nOnly 10% get this right! 🤯👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on مرعب: 56 جنديًا تشاديًا قُتلوا.. أفريقيا... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🎯 PREDICTION GAME: What happens by end of 2026?\n\nDrop your prediction — I'll pin the best one! 📌\n\nMost creative prediction wins a shoutout! 🏆"
+    },
+    "score": 33
+  },
+  {
+    "scheduled_date": "2026-10-16",
+    "topic": "[NEWS] US ambassador says Cuba's regime is 'shaky': Why the US military focus on Havana changes everything",
+    "title": "خطير: كوبا على وشك الانهيار.. أمريكا تراقب!",
+    "script_path": "batch_output/2026-10-16/script.json",
+    "video_path": "batch_output/2026-10-16/short.mp4",
+    "audio_path": "batch_output/2026-10-16/narration.mp3",
+    "thumbnail_path": "batch_output/2026-10-16/thumbnail.png",
+    "language": "ar",
+    "published": false,
+    "engagement_pack": {
+      "pinned_comment": "⚡ Hot take: What happens next?\n\n🔴 Full-scale war\n🟡 Cold war standoff\n🟢 Peace deal\n\nVote below! Most get this WRONG 👇",
+      "community_poll": {
+        "text": "🔥 After watching today's analysis on خطير: كوبا على وشك الانهيار.. أمريكا ترا... What's YOUR prediction?",
+        "poll_options": [
+          "Full escalation 💥",
+          "Diplomatic solution 🤝",
+          "Status quo continues",
+          "Something nobody expects 🔮"
+        ]
+      },
+      "debate_starter": "",
+      "prediction_game": "🎯 PREDICTION GAME: What happens by end of 2026?\n\nDrop your prediction — I'll pin the best one! 📌\n\nMost creative prediction wins a shoutout! 🏆"
+    },
+    "score": 30
+  },
+  {
+    "scheduled_date": "2026-10-17",
+    "topic": "[NEWS] Why Iran's threat to US AI infrastructure should terrify American tech giants",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-18",
+    "topic": "[NEWS] Two women killed by intercepted Houthi missile debris: Why this escalation should terrify the Middle East",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-19",
+    "topic": "[NEWS] Iran-allied militia tells residents near the US Embassy in Iraq to evacuate: The REAL reason behind this terrifying warning",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-20",
+    "topic": "[NEWS] Russian Kh-101 Missile Enters NATO Airspace: What does this mean for Finland and the entire Western alliance?",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
+  },
+  {
+    "scheduled_date": "2026-10-21",
+    "topic": "[NEWS] U.S. warship spotted near Cuba: What nobody is telling you about Trump's military threat",
+    "title": "?",
+    "script_path": null,
+    "video_path": null,
+    "published": false,
+    "error": "Tüm script üretim denemeleri başarısız oldu."
   }
 ]
